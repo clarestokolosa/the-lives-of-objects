@@ -2,7 +2,7 @@
   {
     "sku": "CS061",
     "title": "Sleeping on the Way Home v1",
-    "price_usd": 850.0,
+    "price_usd": 893.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "17 x 13",
@@ -26,7 +26,7 @@
   {
     "sku": "CS156",
     "title": "Bike ride to work Uptown NYC",
-    "price_usd": 850.0,
+    "price_usd": 893.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "20 x 13",
@@ -38,7 +38,7 @@
   {
     "sku": "CS157",
     "title": "Flag in front of the Met Museum NYC",
-    "price_usd": 850.0,
+    "price_usd": 893.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "20 x 13",
@@ -50,7 +50,7 @@
   {
     "sku": "CS189",
     "title": "Queens Historical Society Garden",
-    "price_usd": 500.0,
+    "price_usd": 525.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "10.5 x 14.5  ",
@@ -62,7 +62,7 @@
   {
     "sku": "CS193",
     "title": "Solitude",
-    "price_usd": 700.0,
+    "price_usd": 735.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "15 x 22",
@@ -74,7 +74,7 @@
   {
     "sku": "CS247",
     "title": "Water Bottle",
-    "price_usd": 150.0,
+    "price_usd": 158.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "10.25 x 14",
@@ -86,7 +86,7 @@
   {
     "sku": "CS250",
     "title": "Basket with Pumpkin And wine bottle",
-    "price_usd": 650.0,
+    "price_usd": 683.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "15.5 x 22.5",
@@ -98,7 +98,7 @@
   {
     "sku": "CS252",
     "title": "Bubble Gum and Candy",
-    "price_usd": 600.0,
+    "price_usd": 630.0,
     "price_eur": null,
     "medium": "Pastel",
     "size_unframed": "19 x 26",
@@ -122,7 +122,7 @@
   {
     "sku": "CS348",
     "title": "Comfortable Black Shoes",
-    "price_usd": 900.0,
+    "price_usd": 945.0,
     "price_eur": null,
     "medium": "Pastel",
     "size_unframed": "23 x 28",
@@ -134,7 +134,7 @@
   {
     "sku": "CS365",
     "title": "Sketching Hands on New York Times",
-    "price_usd": 800.0,
+    "price_usd": 840.0,
     "price_eur": null,
     "medium": "Pastel",
     "size_unframed": "21 x 13",
@@ -146,7 +146,7 @@
   {
     "sku": "CS378",
     "title": "Manhattan Bridge",
-    "price_usd": 2600.0,
+    "price_usd": 2730.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "40 x 30",
@@ -156,21 +156,9 @@
     "visible": "yes"
   },
   {
-    "sku": "CS379",
-    "title": "59 Street Bridge from Manhattan",
-    "price_usd": 900.0,
-    "price_eur": null,
-    "medium": "Watercolor",
-    "size_unframed": "23 x 30",
-    "size_framed": "27 x 34",
-    "image_url": "./images/CS379.jpg",
-    "product_url": "",
-    "visible": "yes"
-  },
-  {
     "sku": "CS380",
     "title": "Impression of Queens Boro Bridge",
-    "price_usd": 200.0,
+    "price_usd": 210.0,
     "price_eur": null,
     "medium": "Acrylic",
     "size_unframed": "8 x 10",
@@ -182,7 +170,7 @@
   {
     "sku": "CS389",
     "title": "Detail of 59 Street Bridge from Manhattan",
-    "price_usd": 250.0,
+    "price_usd": 450.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "19.25 x 8",
@@ -194,7 +182,7 @@
   {
     "sku": "CS394",
     "title": "Water is Refreshing",
-    "price_usd": 250.0,
+    "price_usd": 263.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "14 x 10",
@@ -206,7 +194,7 @@
   {
     "sku": "CS410",
     "title": "Flip Phone on New York Times",
-    "price_usd": 800.0,
+    "price_usd": 840.0,
     "price_eur": null,
     "medium": "Mixed Media",
     "size_unframed": "22 x 27",
@@ -218,7 +206,7 @@
   {
     "sku": "CS406",
     "title": "Lady Violet,  Four Your Thoughts",
-    "price_usd": 2158.0,
+    "price_usd": 2266.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "64 x 10.5",
@@ -230,7 +218,7 @@
   {
     "sku": "CS416",
     "title": "Lady Verdi, Waiting Four Her Stop",
-    "price_usd": 2158.0,
+    "price_usd": 2266.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "64 x 10.5",
@@ -242,7 +230,7 @@
   {
     "sku": "CS442",
     "title": "Plant on Terrace, San Carlo, Roma",
-    "price_usd": 350.0,
+    "price_usd": 368.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "10.5 X 8",
@@ -254,7 +242,7 @@
   {
     "sku": "CS468",
     "title": "Cappuccino Cups of Morning coffee with Friends",
-    "price_usd": 571.0,
+    "price_usd": 600.0,
     "price_eur": null,
     "medium": "Oil",
     "size_unframed": "16 x 20",
@@ -266,7 +254,7 @@
   {
     "sku": "CS472",
     "title": "Green Umbrella 22in x 12in Pastel on Newsprint Stokolosa",
-    "price_usd": 855.0,
+    "price_usd": 898.0,
     "price_eur": null,
     "medium": "Pastel",
     "size_unframed": "22 x 12",
@@ -278,7 +266,7 @@
   {
     "sku": "CS473",
     "title": "Earbuds Pastel on NYT Newspaper",
-    "price_usd": 855.0,
+    "price_usd": 898.0,
     "price_eur": null,
     "medium": "Pastel",
     "size_unframed": "22 x 12",
@@ -290,7 +278,7 @@
   {
     "sku": "CS476",
     "title": "Black Sneakers with Violet",
-    "price_usd": 1000.0,
+    "price_usd": 1050.0,
     "price_eur": null,
     "medium": "Pastel",
     "size_unframed": "22 x 24",
@@ -302,7 +290,7 @@
   {
     "sku": "CS477",
     "title": "Winter Hat in Blue",
-    "price_usd": 855.0,
+    "price_usd": 898.0,
     "price_eur": null,
     "medium": "Pastel",
     "size_unframed": "22 x12",
@@ -314,7 +302,7 @@
   {
     "sku": "CS478",
     "title": "Purple Gloves with Orange",
-    "price_usd": 855.0,
+    "price_usd": 898.0,
     "price_eur": null,
     "medium": "Pastel",
     "size_unframed": "22 x12",
@@ -326,7 +314,7 @@
   {
     "sku": "CS479",
     "title": "Blue Eyeglasses with Orange",
-    "price_usd": 855.0,
+    "price_usd": 898.0,
     "price_eur": null,
     "medium": "Pastel",
     "size_unframed": "22 x12",
@@ -338,7 +326,7 @@
   {
     "sku": "CS481",
     "title": "Nike Cap",
-    "price_usd": 855.0,
+    "price_usd": 898.0,
     "price_eur": null,
     "medium": "Pastel",
     "size_unframed": "22 x 12",
@@ -350,7 +338,7 @@
   {
     "sku": "CS482",
     "title": "Pink Watch with Green",
-    "price_usd": 855.0,
+    "price_usd": 898.0,
     "price_eur": null,
     "medium": "Pastel",
     "size_unframed": "22 x 12",
@@ -362,7 +350,7 @@
   {
     "sku": "CS483",
     "title": "Earbuds with Pink",
-    "price_usd": 855.0,
+    "price_usd": 898.0,
     "price_eur": null,
     "medium": "Pastel",
     "size_unframed": "22 x12",
@@ -374,7 +362,7 @@
   {
     "sku": "CS484",
     "title": "59 Street Bridge in Bronze with Treeline",
-    "price_usd": 190.0,
+    "price_usd": 200.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "7.9 x 7.9",
@@ -386,7 +374,7 @@
   {
     "sku": "CS485",
     "title": "59 Street Bridge in Red and Yellow",
-    "price_usd": 190.0,
+    "price_usd": 200.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "7.9 x 7.9",
@@ -398,7 +386,7 @@
   {
     "sku": "CS499",
     "title": "Pink Pitcher",
-    "price_usd": 95.0,
+    "price_usd": 100.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "8.5 x 5.5",
@@ -410,7 +398,7 @@
   {
     "sku": "CS500",
     "title": "Pink Soda Pop Can",
-    "price_usd": 95.0,
+    "price_usd": 100.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "8.5 x 5.5",
@@ -422,7 +410,7 @@
   {
     "sku": "CS510",
     "title": "Blue Milk Pitcher",
-    "price_usd": 100.0,
+    "price_usd": 105.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "8.5 x 5.5",
@@ -434,7 +422,7 @@
   {
     "sku": "CS512",
     "title": "Red Cortona Oil Decantor with Sunflower",
-    "price_usd": 100.0,
+    "price_usd": 105.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "8.5 x 5.5",
@@ -446,7 +434,7 @@
   {
     "sku": "CS516",
     "title": "Green bottle in Veridian Green",
-    "price_usd": 100.0,
+    "price_usd": 105.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "8.5 x 5.5",
@@ -458,7 +446,7 @@
   {
     "sku": "CS517",
     "title": "Flask Bottle in Veridian Green",
-    "price_usd": 100.0,
+    "price_usd": 105.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "8.5 x 5.5",
@@ -470,7 +458,7 @@
   {
     "sku": "CS518",
     "title": "Liquid Decantor with Pump in Veridian Green",
-    "price_usd": 100.0,
+    "price_usd": 105.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "8.5 x 5.5",
@@ -482,7 +470,7 @@
   {
     "sku": "CS519",
     "title": "Light Blue Spray Bottle",
-    "price_usd": 100.0,
+    "price_usd": 105.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "8.5 x 5.5",
@@ -494,7 +482,7 @@
   {
     "sku": "CS520",
     "title": "Liquid Decantor in Light Blue",
-    "price_usd": 100.0,
+    "price_usd": 105.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "8.5 x 5.5",
@@ -506,7 +494,7 @@
   {
     "sku": "CS521",
     "title": "Light Blue Water Bottle",
-    "price_usd": 100.0,
+    "price_usd": 105.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "8.5 x 5.5",
@@ -518,7 +506,7 @@
   {
     "sku": "CS522",
     "title": "Light Blue Bottle",
-    "price_usd": 100.0,
+    "price_usd": 105.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "8.5 x 5.5",
@@ -530,7 +518,7 @@
   {
     "sku": "CS357",
     "title": "Have a Seat",
-    "price_usd": 200.0,
+    "price_usd": 210.0,
     "price_eur": null,
     "medium": "Watercolor",
     "size_unframed": "14 x 10",
@@ -542,11 +530,11 @@
   {
     "sku": "CS358",
     "title": "Kitchen Utensils with Purple Glass",
-    "price_usd": 175.0,
+    "price_usd": 184.0,
     "price_eur": null,
     "medium": "Watercolor",
-    "size_unframed": "",
-    "size_framed": "",
+    "size_unframed": "9 x 12",
+    "size_framed": "12 x 15",
     "image_url": "./images/CS358.jpg",
     "product_url": "https://clarestokolosa.com/product/kitchen-utensils-with-purple-glass/",
     "visible": "yes"
@@ -554,13 +542,157 @@
   {
     "sku": "CS370",
     "title": "Tools for the Kitchen",
-    "price_usd": 200.0,
+    "price_usd": 210.0,
     "price_eur": null,
     "medium": "Watercolor",
-    "size_unframed": "",
-    "size_framed": "",
+    "size_unframed": "9 x 12",
+    "size_framed": "12 x 15",
     "image_url": "./images/CS370.jpg",
     "product_url": "https://clarestokolosa.com/product/tools-for-the-kitchen/",
+    "visible": "yes"
+  },
+  {
+    "sku": "CS487",
+    "title": "59th Street Bridge from Manhattan Side",
+    "price_usd": 550.0,
+    "price_eur": null,
+    "medium": "Watercolor",
+    "size_unframed": "22 x 20",
+    "size_framed": "27 x 25",
+    "image_url": "./images/CS487.jpg",
+    "product_url": "https://clarestokolosa.com/product/59th-street-bridge-from-manhattan-side/",
+    "visible": "yes"
+  },
+  {
+    "sku": "CS509",
+    "title": "Honey Jar in Blue",
+    "price_usd": 105.0,
+    "price_eur": null,
+    "medium": "Watercolor",
+    "size_unframed": "5.5 x 8.5",
+    "size_framed": "8.75 x 8.75",
+    "image_url": "./images/CS509.jpg",
+    "product_url": "https://clarestokolosa.com/product/honey-jar-in-blue/",
+    "visible": "yes"
+  },
+  {
+    "sku": "CS025",
+    "title": "The Queen’s Boro Bridge, NYC",
+    "price_usd": 3042.0,
+    "price_eur": null,
+    "medium": "Watercolor",
+    "size_unframed": "28 x 32",
+    "size_framed": "35.75 x 39.75",
+    "image_url": "./images/CS025.jpg",
+    "product_url": "https://clarestokolosa.com/product/the-59th-street-bridge-nyc/",
+    "visible": "yes"
+  },
+  {
+    "sku": "CS236",
+    "title": "Paper Factory View from my Window",
+    "price_usd": 210.0,
+    "price_eur": null,
+    "medium": "Watercolor",
+    "size_unframed": "7.25 x 10.25",
+    "size_framed": "9.25 x 12.25",
+    "image_url": "./images/CS236.jpg",
+    "product_url": "https://clarestokolosa.com/product/paper-factory-view-from-my-window/",
+    "visible": "yes"
+  },
+  {
+    "sku": "CS449",
+    "title": "The El",
+    "price_usd": 4200.0,
+    "price_eur": null,
+    "medium": "Oil",
+    "size_unframed": "40.5 x 29",
+    "size_framed": "43 x 31",
+    "image_url": "./images/CS449.jpg",
+    "product_url": "https://clarestokolosa.com/product/the-el/",
+    "visible": "yes"
+  },
+  {
+    "sku": "CS343",
+    "title": "Antique Rocker with Blanket",
+    "price_usd": 420.0,
+    "price_eur": null,
+    "medium": "Watercolor",
+    "size_unframed": "14 x 10",
+    "size_framed": "21.25 x 17.25",
+    "image_url": "./images/CS343.jpg",
+    "product_url": "https://clarestokolosa.com/product/antique-rocker-with-blanket/",
+    "visible": "yes"
+  },
+  {
+    "sku": "CS435",
+    "title": "Living Room With Plants",
+    "price_usd": 394.0,
+    "price_eur": null,
+    "medium": "Watercolor",
+    "size_unframed": "10 x 14",
+    "size_framed": "17 x 21.25",
+    "image_url": "./images/CS435.jpg",
+    "product_url": "https://clarestokolosa.com/product/living-room-with-plants/",
+    "visible": "yes"
+  },
+  {
+    "sku": "CS218",
+    "title": "Chrysler Building",
+    "price_usd": 499.0,
+    "price_eur": null,
+    "medium": "Watercolor",
+    "size_unframed": "10.25 x 14",
+    "size_framed": "12.25 x 16",
+    "image_url": "./images/CS218.jpg",
+    "product_url": "https://clarestokolosa.com/product/chrysler-building/",
+    "visible": "yes"
+  },
+  {
+    "sku": "CS446",
+    "title": "Apple, Pear",
+    "price_usd": 263.0,
+    "price_eur": null,
+    "medium": "Watercolor",
+    "size_unframed": "11 x 15",
+    "size_framed": "17.5 x 21.25",
+    "image_url": "./images/CS446.jpg",
+    "product_url": "https://clarestokolosa.com/product/apple-pear/",
+    "visible": "yes"
+  },
+  {
+    "sku": "CS489",
+    "title": "Madison Park Fountain in Spring",
+    "price_usd": 420.0,
+    "price_eur": null,
+    "medium": "Watercolor",
+    "size_unframed": "12 x 9",
+    "size_framed": "15 x 12",
+    "image_url": "./images/CS489.jpg",
+    "product_url": "https://clarestokolosa.com/product/madison-park-fountain-in-spring/",
+    "visible": "yes"
+  },
+  {
+    "sku": "CS490",
+    "title": "Madison Park in Springtime",
+    "price_usd": 420.0,
+    "price_eur": null,
+    "medium": "Watercolor",
+    "size_unframed": "12 x 9",
+    "size_framed": "15 x 12",
+    "image_url": "./images/CS490.jpg",
+    "product_url": "https://clarestokolosa.com/product/madison-park-in-springtime/",
+    "visible": "yes"
+  },
+  {
+    "sku": "CS352",
+    "title": "Eyeglasses: The Better to See You",
+    "price_usd": 945.0,
+    "price_eur": null,
+    "medium": "Pastel",
+    "size_unframed": "21 x 13",
+    "size_framed": "31.75 x 23.75",
+    "image_url": "./images/CS352.jpg",
+    "product_url": "https://clarestokolosa.com/product/eyeglasses-the-better-to-see-you/",
     "visible": "yes"
   }
 ]

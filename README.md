@@ -1,6 +1,6 @@
 # Clare Stokolosa — The Lives of Objects
 
-Exhibition catalog and printable price list for New York City. Both views use the same 47 entries in artworks.json. Prices are original USD inventory amounts, without added fees.
+Exhibition catalog and printable price list for New York City. Both views use the same 58 entries in artworks.json. Prices use Clare’s current USD shop listings where available, without any additional fee. Inventory prices are retained only where no shop listing is available.
 
 ## Edit artworks
 
@@ -14,7 +14,7 @@ Edit show.json to change the exhibit title, subtitle, currency, price field, or 
 
 ## Printable list and QR
 
-The printable catalog retains the previous exhibition's 12-point text and uniform rows, ascending SKU order, repeated headings, and page numbers. The current 47 artworks fit into three A4 pages, filling each page before starting the next. Select A4 paper, 100% scale, and disable the browser's own headers and footers.
+The printable catalog retains the previous exhibition's 12-point text and uniform rows, ascending SKU order, repeated headings, and page numbers. The current 58 artworks fit into three A4 pages, filling each page before starting the next. Select A4 paper, 100% scale, and disable the browser's own headers and footers.
 
 The QR at the top right is a clearly labeled, non-scannable placeholder. When the final URL is known, replace **qr-code.png** in the repository root with your new PNG QR image and commit. Keep the exact filename; no code or settings edits are needed. The print action requests a fresh QR image each time.
 
@@ -28,4 +28,4 @@ Copy all project files into a repository on Clare's account and enable Pages the
 
 The purple signature is clare-logo.png. Artwork images are display-size copies. Right-click, touch saving, and dragging are discouraged on artwork images, but screenshots and direct-file access remain possible.
 
-CS148, CS346, CS379, and CS522 use inventory details because they were not returned by the current public shop feed. Confirm their availability before the show. Dimensions for CS358 and CS370 were absent from both sources and are left blank. Do not upload original inventory spreadsheets or private notes.
+CS148 and CS346 use inventory details because they were not returned by the current public shop feed. Confirm their availability before the show. CS358 and CS370 now use the product-page dimensions: 9 x 12 inches unframed, 12 x 15 framed. CS379 has been replaced by the verified CS487 listing. CS509 uses the current $105 shop price. CS583, CS584, CS585, CS586, CS587, CS589, and CS590 could not be verified in the shop or inventory and have not been added. Do not upload original inventory spreadsheets or private notes.
